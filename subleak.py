@@ -217,7 +217,7 @@ def print_banner():
      ____) | |_| | |_) | |__|  __/ (_| | |   < 
     |_____/ \__,_|_.__/|_____\___|\__,_| |_|\_\
                                                  
-                    """ + Fore.WHITE + """[ Subdomain Reconnaissance Tool — PRO ]
+                    """ + Fore.WHITE + """[ Subdomain Reconnaissance Tool — PRO  ROOT DZLAB ]
                     """ + Fore.YELLOW + """[ v5.0 | DNS Zone | CNAME Walk | MX | CDN ]
     """ + Style.RESET_ALL
     print(banner)
